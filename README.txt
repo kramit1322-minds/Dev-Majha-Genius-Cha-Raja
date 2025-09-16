@@ -1,0 +1,1 @@
+Add your ganpati.jpg image in this folder
